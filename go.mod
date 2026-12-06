@@ -3,7 +3,7 @@ module github.com/ushitora-anqou/magout
 go 1.26.0
 
 require (
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	golang.org/x/tools v0.53.0
 	k8s.io/api v0.37.3
