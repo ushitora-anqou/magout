@@ -20,9 +20,9 @@ const _jobStatusType_name = "jobStatusUnknownjobStatusNotFoundjobStatusCompleted
 var _jobStatusType_index = [...]uint8{0, 16, 33, 51, 72, 87}
 
 func (i jobStatusType) String() string {
-	idx := int(i) - 4
-	if i < 4 || idx >= len(_jobStatusType_index)-1 {
+	if i < 4 || i > 8 {
 		return "jobStatusType(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
+	idx := int64(i) - 4
 	return _jobStatusType_name[_jobStatusType_index[idx]:_jobStatusType_index[idx+1]]
 }
