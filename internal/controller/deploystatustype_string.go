@@ -19,9 +19,9 @@ const _deployStatusType_name = "deployStatusUnknowndeployStatusNotFounddeploySta
 var _deployStatusType_index = [...]uint8{0, 19, 39, 56, 76}
 
 func (i deployStatusType) String() string {
-	idx := int(i) - 0
-	if i < 0 || idx >= len(_deployStatusType_index)-1 {
+	if i < 0 || i > 3 {
 		return "deployStatusType(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
+	idx := int64(i) - 0
 	return _deployStatusType_name[_deployStatusType_index[idx]:_deployStatusType_index[idx+1]]
 }

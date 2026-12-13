@@ -24,9 +24,9 @@ const _whatToDoType_name = "shouldCreatePreMigrationJobshouldCreatePostMigration
 var _whatToDoType_index = [...]uint16{0, 27, 55, 79, 105, 140, 186, 214, 241, 256}
 
 func (i whatToDoType) String() string {
-	idx := int(i) - 9
-	if i < 9 || idx >= len(_whatToDoType_index)-1 {
+	if i < 9 || i > 17 {
 		return "whatToDoType(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
+	idx := int64(i) - 9
 	return _whatToDoType_name[_whatToDoType_index[idx]:_whatToDoType_index[idx+1]]
 }
